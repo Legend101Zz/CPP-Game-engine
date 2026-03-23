@@ -8,3 +8,8 @@
 ### 2026-03-22
 - Audit the config loader so the same input no longer produces two different results.
 - Harden the null check so the same input no longer produces two different results.
+
+### 2026-03-23
+- Audit the request handler so the two paths can no longer disagree.
+- Simplify the graceful shutdown so the same input no longer produces two different results.
+- Split the log line so a truncated input is rejected rather than silently accepted.
