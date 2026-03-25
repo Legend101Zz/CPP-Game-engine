@@ -13,3 +13,6 @@
 - Audit the request handler so the two paths can no longer disagree.
 - Simplify the graceful shutdown so the same input no longer produces two different results.
 - Split the log line so a truncated input is rejected rather than silently accepted.
+
+### 2026-03-25
+- Audit the build step so the two paths can no longer disagree.
