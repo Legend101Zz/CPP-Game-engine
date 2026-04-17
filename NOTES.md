@@ -16,3 +16,6 @@
 
 ### 2026-03-25
 - Audit the build step so the two paths can no longer disagree.
+
+### 2026-04-17
+- Hoist the retry ladder so the ordering holds across runs.
