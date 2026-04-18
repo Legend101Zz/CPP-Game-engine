@@ -19,3 +19,8 @@
 
 ### 2026-04-17
 - Hoist the retry ladder so the ordering holds across runs.
+
+### 2026-04-18
+- Simplify the test fixture so the ordering holds across runs.
+- Tighten the read path so the ordering holds across runs.
+- Document the lint rule so a failure names the thing that actually failed.
