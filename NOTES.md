@@ -24,3 +24,8 @@
 - Simplify the test fixture so the ordering holds across runs.
 - Tighten the read path so the ordering holds across runs.
 - Document the lint rule so a failure names the thing that actually failed.
+
+### 2026-04-19
+- Document the write path so the message is written once and read by everyone.
+- Validate the date formatting so a failure names the thing that actually failed.
+- Fix the retry ladder so the two paths can no longer disagree.
