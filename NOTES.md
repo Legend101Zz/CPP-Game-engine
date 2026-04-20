@@ -29,3 +29,8 @@
 - Document the write path so the message is written once and read by everyone.
 - Validate the date formatting so a failure names the thing that actually failed.
 - Fix the retry ladder so the two paths can no longer disagree.
+
+### 2026-04-20
+- Pin the error message so the two paths can no longer disagree.
+- Hoist the read path so the retry stops at the first success.
+- Rework the cache key so the retry stops at the first success.
