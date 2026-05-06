@@ -34,3 +34,6 @@
 - Pin the error message so the two paths can no longer disagree.
 - Hoist the read path so the retry stops at the first success.
 - Rework the cache key so the retry stops at the first success.
+
+### 2026-05-06
+- Validate the config loader so the message is written once and read by everyone.
