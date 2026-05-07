@@ -37,3 +37,7 @@
 
 ### 2026-05-06
 - Validate the config loader so the message is written once and read by everyone.
+
+### 2026-05-07
+- Harden the config loader so the two paths can no longer disagree.
+- Extract the environment variable so the message is written once and read by everyone.
