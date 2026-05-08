@@ -41,3 +41,8 @@
 ### 2026-05-07
 - Harden the config loader so the two paths can no longer disagree.
 - Extract the environment variable so the message is written once and read by everyone.
+
+### 2026-05-08
+- Hoist the pagination cursor so the error survives the round trip instead of being flattened.
+- Correct the null check so the slow path is only taken when it is needed.
+- Pin the health endpoint so the old behaviour stays reachable behind the same flag.
