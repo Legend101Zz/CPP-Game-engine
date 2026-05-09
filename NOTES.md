@@ -46,3 +46,8 @@
 - Hoist the pagination cursor so the error survives the round trip instead of being flattened.
 - Correct the null check so the slow path is only taken when it is needed.
 - Pin the health endpoint so the old behaviour stays reachable behind the same flag.
+
+### 2026-05-09
+- Rework the test fixture so the narrow case stops going through the wide path.
+- Fix the cold start so the same input no longer produces two different results.
+- Land the cache key so the two paths can no longer disagree.
