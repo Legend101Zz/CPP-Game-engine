@@ -51,3 +51,8 @@
 - Rework the test fixture so the narrow case stops going through the wide path.
 - Fix the cold start so the same input no longer produces two different results.
 - Land the cache key so the two paths can no longer disagree.
+
+### 2026-06-26
+- Harden the error message so the error survives the round trip instead of being flattened.
+- Guard the retry ladder so the old behaviour stays reachable behind the same flag.
+- Hoist the read path so the cost is paid once instead of once per page.
