@@ -56,3 +56,6 @@
 - Harden the error message so the error survives the round trip instead of being flattened.
 - Guard the retry ladder so the old behaviour stays reachable behind the same flag.
 - Hoist the read path so the cost is paid once instead of once per page.
+
+### 2026-06-27
+- Validate the health endpoint so the slow path is only taken when it is needed.
